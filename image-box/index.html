@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Private Image Box</title>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+
+<h2>🔒 Image Box</h2>
+
+<!-- LOGIN -->
+<input id="email" type="email" placeholder="Email">
+<input id="password" type="password" placeholder="Password">
+<button id="loginBtn">Login</button>
+
+<!-- UPLOAD -->
+<div id="uploadSection" style="display:none;">
+  <input type="file" id="imageInput" accept="image/*">
+  <button id="uploadBtn">Upload Image</button>
+</div>
+
+<!-- RESULT -->
+<div id="result"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
