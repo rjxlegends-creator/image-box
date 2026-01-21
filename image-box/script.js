@@ -39,7 +39,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const { data } = await client
       .from("box")
       .select("*")
-      .eq("user_email", user.email)
+      .eq("user_id", user.email)
       .single();
 
     if (data && data.uploaded) {
@@ -96,3 +96,4 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
 });
+
